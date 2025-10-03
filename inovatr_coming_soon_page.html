@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Inovatr — Coming Soon</title>
+  <meta name="description" content="Inovatr Private Limited is building ambitious, consumer-first apps. Join the waitlist to get early access." />
+  <meta name="robots" content="index,follow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <meta property="og:title" content="Inovatr — Coming Soon" />
+  <meta property="og:description" content="We’re crafting something new. Be first to try it." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://inovatr.io" />
+  <meta property="og:image" content="https://inovatr.io/og-image.jpg" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>✨</text></svg>">
+  <style>
+    :root { color-scheme: light dark; }
+    html, body { height: 100%; }
+    body { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; }
+  </style>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-slate-950 via-slate-900 to-slate-800 text-slate-100">
+  <!--
+    NOTE: Replace FORM_ENDPOINT below with your provider (e.g., Formspree, GetWaitlist, Beehiiv, Mailchimp).
+    If deploying on Netlify, keep data-netlify="true" and name="waitlist" for built-in submissions.
+    Update the footer address/email as needed.
+  -->
+
+  <div class="relative overflow-hidden">
+    <!-- Glow / deco -->
+    <div class="pointer-events-none absolute -top-32 left-1/2 -translate-x-1/2 h-96 w-[48rem] rounded-full bg-cyan-400/20 blur-3xl"></div>
+
+    <header class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-8 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="flex h-10 w-10 items-center justify-center rounded-2xl bg-white/10 ring-1 ring-white/15 backdrop-blur">
+          <span class="text-xl">⚡</span>
+        </div>
+        <span class="text-2xl font-extrabold tracking-tight">
+          <span class="bg-clip-text text-transparent bg-gradient-to-r from-cyan-300 to-sky-400">Inovatr</span>
+        </span>
+      </a>
+      <nav class="hidden sm:flex items-center gap-6 text-sm text-slate-300">
+        <a href="#about" class="hover:text-white">About</a>
+        <a href="#updates" class="hover:text-white">Updates</a>
+        <a href="#contact" class="hover:text-white">Contact</a>
+      </nav>
+    </header>
+
+    <main class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 py-20 sm:py-28">
+      <section class="text-center">
+        <div class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-slate-300">
+          <span class="inline-flex h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          Building at Inovatr Private Limited
+        </div>
+        <h1 class="mt-6 text-4xl sm:text-6xl font-extrabold tracking-tight">
+          We’re crafting <span class="bg-clip-text text-transparent bg-gradient-to-r from-cyan-300 to-indigo-400">what’s next</span>
+        </h1>
+        <p class="mt-5 text-base sm:text-lg text-slate-300 max-w-2xl mx-auto">
+          Ambitious, consumer-first apps designed in India, built for the world. Be an early insider—get product drops, private betas, and launch news.
+        </p>
+
+        <!-- Waitlist form -->
+        <form id="waitlist-form" name="waitlist" data-netlify="true" method="POST"
+              class="mt-8 mx-auto max-w-md flex items-center gap-3">
+          <input type="hidden" name="form-name" value="waitlist" />
+          <label for="email" class="sr-only">Email address</label>
+          <input id="email" name="email" type="email" required placeholder="you@domain.com"
+                 class="w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-cyan-400/60" />
+          <button type="submit"
+                  class="rounded-xl bg-cyan-400/90 hover:bg-cyan-400 text-slate-900 font-semibold px-5 py-3 transition">
+            Notify me
+          </button>
+        </form>
+        <p id="form-hint" class="mt-3 text-xs text-slate-400">No spam. Unsubscribe anytime.</p>
+        <p id="form-success" class="mt-3 hidden text-sm text-emerald-300">Thanks! You’re on the list. 🎉</p>
+        <p id="form-error" class="mt-3 hidden text-sm text-red-300">Hmm, something went wrong. Please try again.</p>
+      </section>
+
+      <section id="about" class="mt-24 grid sm:grid-cols-3 gap-6">
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <h3 class="text-lg font-semibold">Consumer-first</h3>
+          <p class="mt-2 text-sm text-slate-300">We obsess over delightful, simple experiences that solve real problems for everyday users.</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <h3 class="text-lg font-semibold">Global by design</h3>
+          <p class="mt-2 text-sm text-slate-300">Born in India, built to scale worldwide with modern infra, privacy, and accessibility in mind.</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <h3 class="text-lg font-semibold">Fast iteration</h3>
+          <p class="mt-2 text-sm text-slate-300">We ship, learn, and improve quickly—your feedback directly shapes what we build.</p>
+        </div>
+      </section>
+
+      <section id="updates" class="mt-24">
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <h3 class="text-xl font-semibold">Road to launch</h3>
+          <ol class="mt-4 space-y-3 text-sm text-slate-300">
+            <li class="flex items-start gap-3">
+              <span class="mt-1 inline-flex h-2 w-2 rounded-full bg-cyan-400"></span>
+              <div><strong>Now</strong>: Research & concept validation</div>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="mt-1 inline-flex h-2 w-2 rounded-full bg-sky-400"></span>
+              <div><strong>Next</strong>: Prototype & private beta (invite-only)</div>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="mt-1 inline-flex h-2 w-2 rounded-full bg-indigo-400"></span>
+              <div><strong>Later</strong>: Public launch on iOS & Android</div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="contact" class="mt-24">
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+          <div>
+            <h3 class="text-xl font-semibold">Media / Partnerships</h3>
+            <p class="mt-1 text-sm text-slate-300">Write to us and we’ll get back within 48 hours.</p>
+          </div>
+          <div class="flex items-center gap-3">
+            <a href="mailto:contact@inovatr.io" class="rounded-xl border border-white/15 bg-white/10 px-4 py-2 text-sm hover:bg-white/15">contact@inovatr.io</a>
+            <a href="https://x.com/" target="_blank" class="rounded-xl border border-white/15 bg-white/10 px-4 py-2 text-sm hover:bg-white/15">X (Twitter)</a>
+            <a href="https://www.linkedin.com/" target="_blank" class="rounded-xl border border-white/15 bg-white/10 px-4 py-2 text-sm hover:bg-white/15">LinkedIn</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pb-12 pt-10 text-sm text-slate-400">
+      <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <p>© <span id="year"></span> Inovatr Private Limited. All rights reserved.</p>
+        <p>Lucknow, India · <a href="#" class="underline hover:text-slate-200">Privacy</a> · <a href="#" class="underline hover:text-slate-200">Terms</a></p>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Minimal no-backend form handler
+    const form = document.getElementById('waitlist-form');
+    const success = document.getElementById('form-success');
+    const error = document.getElementById('form-error');
+    const hint = document.getElementById('form-hint');
+
+    // OPTIONAL: set a provider endpoint here (e.g., Formspree)
+    // Example: const FORM_ENDPOINT = 'https://formspree.io/f/xxxxxx';
+    const FORM_ENDPOINT = '';
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      success.classList.add('hidden');
+      error.classList.add('hidden');
+
+      const email = (new FormData(form)).get('email');
+      if (!email) return;
+
+      try {
+        if (FORM_ENDPOINT) {
+          const res = await fetch(FORM_ENDPOINT, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ email })
+          });
+          if (!res.ok) throw new Error('Network');
+        } else {
+          // Fallback: open mail client
+          window.location.href = `mailto:contact@inovatr.io?subject=Waitlist&body=Please add %3C${encodeURIComponent(email)}%3E to the waitlist.`;
+        }
+        form.reset();
+        hint.classList.add('hidden');
+        success.classList.remove('hidden');
+      } catch (err) {
+        error.classList.remove('hidden');
+      }
+    });
+  </script>
+</body>
+</html>
